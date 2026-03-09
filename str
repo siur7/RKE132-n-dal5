@@ -1,0 +1,13 @@
+text = "Python"
+for letter in text:
+    print(letter)
+    text = "Hello"
+for i in range(4, -1, -1):
+    print(text[i])
+    text = "hello"
+
+length = len(text)
+print(length)
+
+for letter in range(len(text) - 1, -1, -1):
+    print(text[letter])
